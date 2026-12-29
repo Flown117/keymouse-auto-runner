@@ -131,27 +131,6 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 打包采用 PyInstaller 目录模式（`onedir`），发布时请保持 `KeyMouseRunner.exe` 与 `_internal` 文件夹在同一目录，不要单独移动 exe。
 
-## 上传到 GitHub
-
-推荐将“源码仓库”和“安装包文件”分开管理：
-
-1. 将本目录初始化为 Git 仓库并推送到 GitHub（`build/`、`dist/`、`release/` 已在 `.gitignore` 中忽略）。
-2. 推送 `v1.0.0` 标签，或在 GitHub 的 **Actions** 页面手动运行 `Build Windows Release` 工作流。
-3. 工作流会自动生成安装包、便携包和校验文件，并创建 GitHub Release 附件；也可以在 Releases 页面手动上传 `release/` 下的文件。
-
-示例：
-
-```powershell
-git init
-git add .
-git commit -m "Release v1.0.0"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
-git tag v1.0.0
-git push origin v1.0.0
-```
-
 ## 项目结构
 
 ```text
