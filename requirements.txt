@@ -1,0 +1,2 @@
+# 运行时只使用 Python 标准库（tkinter 包含在 Windows 官方 Python 安装包中）。
+# 此文件保留是为了让 `python -m pip install -r requirements.txt` 也可直接执行。
